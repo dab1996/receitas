@@ -1,5 +1,5 @@
 # Receitas da Avó
-
-# Receitas de Natal
+# As melhores receitas para o Natal
+# As melhores receitas para o Natal
 
 #feature-pull-requests
